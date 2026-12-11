@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="bienvenida">Bienvenidos UTPL</string>
+    <string name="ir_a_home">Ir a Home</string>
+    <string name="titulo_home">Pantalla Home</string>
+    <string name="volver_inicio">Volver al inicio</string>
+    <string name="saludar">Saludar</string>
+    <string name="mensaje_saludo">¡Hola! Bienvenido a la app</string>
+</resources>
