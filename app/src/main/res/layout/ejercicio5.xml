@@ -92,8 +92,6 @@
             android:layout_height="wrap_content"
             android:layout_columnWeight="1"
             android:text="-" />
-
-        <!-- "0" ocupa dos columnas -->
         <Button
             android:layout_width="0dp"
             android:layout_height="wrap_content"

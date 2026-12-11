@@ -21,8 +21,6 @@
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
-
-    <!-- Botones a, b y c en fila -->
     <LinearLayout
         android:id="@+id/layout_horizontal"
         android:layout_width="0dp"
@@ -60,8 +58,6 @@
             android:layout_weight="1"
             android:text="Ej 3" />
     </LinearLayout>
-
-    <!-- Botones inferiores en columna -->
     <LinearLayout
         android:id="@+id/layout_vertical"
         android:layout_width="0dp"
